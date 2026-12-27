@@ -1,0 +1,199 @@
+{
+ "_comment": "Reviewed subtitle wording applied over the translated .srt when patching: {video: {cue number: [Chinese cue, Vietnamese cue]}}. The poem on the tea-bag paper keeps its Chinese characters because the pairing mini-game that follows is played with those glyphs; the compass riddle uses one wording in the evidence text and both videos.",
+ "Mov_02_309_00": {
+  "3": [
+   "<b>雨霁垂柳甚惜晴</b>",
+   "<b>雨霁垂柳甚惜晴 (Vũ tễ Thùy Liễu thậm tích tình)</b>"
+  ],
+  "4": [
+   "<b>日昭冬榕自成亭</b>",
+   "<b>日昭冬榕自成亭 (Nhật chiêu Đông Dung tự thành đình)</b>"
+  ],
+  "5": [
+   "<b>南邑胡杨扑春水</b>",
+   "<b>南邑胡杨扑春水 (Nam ấp Hồ Dương phác xuân thủy)</b>"
+  ],
+  "6": [
+   "<b>北城垂柳逐雁飞</b>",
+   "<b>北城垂柳逐雁飞 (Bắc thành Thùy Liễu trục nhạn phi)</b>"
+  ]
+ },
+ "Mov_SC_801_08": {
+  "1": [
+   "<b>八卦流转</b>",
+   "<b>Bát quái xoay vần</b>"
+  ],
+  "5": [
+   "<b>山压玄水之位</b>",
+   "<b>Sơn đè ngôi Huyền Thủy</b>"
+  ],
+  "6": [
+   "<b>木踞北冥之极</b>",
+   "<b>Mộc chiếm cực Bắc Minh</b>"
+  ]
+ },
+ "Mov_07_631_00": {
+  "4": [
+   "<b>山压玄水之位</b>",
+   "<b>Sơn đè ngôi Huyền Thủy.</b>"
+  ],
+  "5": [
+   "<b>是让艮卦山移到北方玄武的位置</b>",
+   "<b>Tức là dời quẻ Cấn, tượng Sơn, về chỗ Huyền Vũ phương bắc.</b>"
+  ],
+  "6": [
+   "<b>木踞北冥之极</b>",
+   "<b>Mộc chiếm cực Bắc Minh.</b>"
+  ],
+  "7": [
+   "<b>是让青龙木转到北方</b>",
+   "<b>Tức là xoay Thanh Long, hành Mộc, về phương bắc.</b>"
+  ],
+  "8": [
+   "<b>这两样本不该在北方的元素</b>",
+   "<b>Hai thứ này vốn không thuộc về phương bắc,</b>"
+  ]
+ },
+ "Mov_21_201_00": {
+  "11": [
+   "<b>别来无恙啊</b>",
+   "<b>Đã lâu không gặp, ông vẫn khỏe chứ?</b>"
+  ],
+  "44": [
+   "<b>你背后到底是什么人</b>",
+   "<b>Kẻ đứng sau ông rốt cuộc là ai?</b>"
+  ],
+  "45": [
+   "<b>你如果现在交代</b>",
+   "<b>Nếu ông khai bây giờ,</b>"
+  ],
+  "46": [
+   "<b>我们会留给你个体面</b>",
+   "<b>chúng tôi sẽ giữ thể diện cho ông.</b>"
+  ],
+  "48": [
+   "<b>下场你是知道的</b>",
+   "<b>ông biết kết cục ra sao.</b>"
+  ]
+ },
+ "Mov_21_208_02": {
+  "28": [
+   "<b>那还有你牵挂的人</b>",
+   "<b>Ở đó vẫn còn người anh vấn vương à?</b>"
+  ]
+ },
+ "Mov_24_209_00": {
+  "13": [
+   "<b>你怎么了</b>",
+   "<b>Em làm sao vậy?</b>"
+  ]
+ },
+ "Mov_07_507_00": {
+  "8": [
+   "<b>闯他办公室</b>",
+   "<b>xông vào văn phòng ông ấy,</b>"
+  ]
+ },
+ "Mov_18_301_03": {
+  "125": [
+   "<b>留他一条命吧</b>",
+   "<b>tha cho ông ấy một mạng đi.</b>"
+  ]
+ },
+ "Mov_06_209_00": {
+  "7": [
+   "<b>局长</b>",
+   "<b>Cục trưởng,</b>"
+  ]
+ },
+ "Mov_06_216_00": {
+  "1": [
+   "<b>局长</b>",
+   "<b>Cục trưởng.</b>"
+  ]
+ },
+ "Mov_06_211_00": {
+  "6": [
+   "<b>感谢局长提醒</b>",
+   "<b>Cảm ơn cục trưởng đã nhắc nhở.</b>"
+  ]
+ },
+ "Mov_18_207_00": {
+  "38": [
+   "<b>你有事情瞒着我</b>",
+   "<b>Cháu có chuyện giấu chú.</b>"
+  ],
+  "39": [
+   "<b>刚才你在房间里到底在做什么</b>",
+   "<b>Vừa nãy cháu ở trong phòng rốt cuộc đã làm gì?</b>"
+  ]
+ },
+ "Mov_18_212_00": {
+  "20": [
+   "<b>我去换身衣服</b>",
+   "<b>Anh đi thay bộ đồ.</b>"
+  ],
+  "22": [
+   "<b>等等</b>",
+   "<b>Khoan đã,</b>"
+  ],
+  "23": [
+   "<b>我陪你一块去吧</b>",
+   "<b>em đi cùng anh.</b>"
+  ]
+ },
+ "Mov_03_221_00": {
+  "4": [
+   "<b>让我来接应你们</b>",
+   "<b>nên bảo tôi ra tiếp ứng mọi người.</b>"
+  ]
+ },
+ "Mov_12_104_01": {
+  "32": [
+   "<b>你来的时候没有尾巴吧</b>",
+   "<b>Cháu đến đây không bị bám đuôi chứ?</b>"
+  ]
+ },
+ "Mov_12_108_00": {
+  "26": [
+   "<b>你怎么会知道织梦计划</b>",
+   "<b>Sao cháu biết kế hoạch Chức Mộng?</b>"
+  ],
+  "29": [
+   "<b>不该你知道的别打听</b>",
+   "<b>Chuyện cháu không nên biết thì đừng hỏi.</b>"
+  ],
+  "35": [
+   "<b>你的心思还是不要放在一些</b>",
+   "<b>Tâm tư của cháu đừng nên đặt vào những</b>"
+  ],
+  "37": [
+   "<b>我建议你好好考虑一下井上的提议</b>",
+   "<b>Ta khuyên cháu nên cân nhắc đề nghị của Inoue.</b>"
+  ],
+  "38": [
+   "<b>毕竟对你对我</b>",
+   "<b>Dù sao với cháu hay với ta</b>"
+  ],
+  "41": [
+   "<b>如果你实在不愿意的话</b>",
+   "<b>Nếu cháu thật sự không muốn,</b>"
+  ],
+  "57": [
+   "<b>你自己小心点</b>",
+   "<b>Cháu tự cẩn thận.</b>"
+  ]
+ },
+ "Mov_12_316_00": {
+  "56": [
+   "<b>你怎么会知道织梦计划</b>",
+   "<b>Sao cháu biết kế hoạch Chức Mộng?</b>"
+  ]
+ },
+ "Mov_14_110_01": {
+  "19": [
+   "<b>真替你们开心</b>",
+   "<b>Thật mừng cho mọi người.</b>"
+  ]
+ }
+}

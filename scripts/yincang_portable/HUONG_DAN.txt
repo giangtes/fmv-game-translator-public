@@ -1,0 +1,17 @@
+VIET HOA Yinmi (隐藏真探) - goi cai cho may khac
+
+Phien ban game ma goi nay danh cho: xem package.json (version = du lieu game, build = Steam build).
+
+CAI DAT
+1. Tren may moi, cap nhat game tren Steam va chay game it nhat mot lan, roi tat game.
+2. Giai nen ca thu muc YinmiVietHoa (o dau cung duoc).
+3. Nhay dup CaiVietHoa.bat. Script tu tim game qua Steam; neu khong thay se hoi duong dan thu muc game.
+   Ban goc cua cac file bi thay duoc sao luu vao <thu muc game>\_viethoa_backup.
+
+GO BO: nhay dup GoVietHoa.bat.
+
+LUU Y
+- Script tu choi chay khi game dang mo, hoac khi game tren may nay khac phien ban.
+- Khi Steam cap nhat game hoac ban bam "Verify integrity of game files", Viet hoa se mat.
+  Can goi moi dung tu phien ban moi; dung cai goi cu len game da cap nhat.
+- Save game khong bi dong toi.

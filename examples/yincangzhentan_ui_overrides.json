@@ -1,0 +1,1599 @@
+{
+ "assets__resources_profabs_ui.bundle": {
+  "-8994233380072420917": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Normal/Text(big)"
+  },
+  "-8899245708983760437": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/0/Normal/Text"
+  },
+  "-8529302500926625746": {
+   "zh": "人物",
+   "text": "Hồ sơ",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/0/Select/Cover/Text(0)"
+  },
+  "-8087015934532720594": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/7/Normal/Text(big)"
+  },
+  "-7992254130806486581": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Cover/Text (1)"
+  },
+  "-7869617703702197813": {
+   "zh": "关",
+   "text": "Về",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text(0)"
+  },
+  "-7144131441292834357": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/2/Normal/Text"
+  },
+  "-6734891524947515346": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/6/Normal/Text(big)"
+  },
+  "-5980744179916019666": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/8/Normal/Text(big)"
+  },
+  "-5591067053321713205": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/6/Select/Text"
+  },
+  "-5541389866547770933": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Cover/Text (1)"
+  },
+  "-5170887860835939893": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Text (1)"
+  },
+  "-5005917884912268853": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Text (1)"
+  },
+  "-4998869764654045138": {
+   "zh": "百科",
+   "text": "Từ điển",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/2/Select/Cover/Text(0)"
+  },
+  "-4864171902311798738": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/7/Select/Cover/Text (1)"
+  },
+  "-4580646207825999413": {
+   "zh": "物品",
+   "text": "Hộp",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Cover/Text(0)"
+  },
+  "-4125838467165353525": {
+   "zh": "物品",
+   "text": "Hộp",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/7/Select/Cover/Text"
+  },
+  "-3878268119545181749": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/6/Normal/Text"
+  },
+  "-3779437479770265554": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/2/Select/Text"
+  },
+  "-3774940986133870133": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/0/Select/Text"
+  },
+  "-3439522185384785461": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/7/Select/Cover/Text (1)"
+  },
+  "-3253516526599108149": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Text (1)"
+  },
+  "-2984185933079189458": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/0/Select/Cover/Text (1)"
+  },
+  "-2936326028493789138": {
+   "zh": "日",
+   "text": "Sổ",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text(0)"
+  },
+  "-2269604169324590645": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/8/Select/Text (1)"
+  },
+  "-1986393420089488949": {
+   "zh": "人物",
+   "text": "Hồ sơ",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Cover/Text(0)"
+  },
+  "-1986279972525930037": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/2/Select/Text"
+  },
+  "-1929221123479640018": {
+   "zh": "物品",
+   "text": "Hộp",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/7/Select/Cover/Text(0)"
+  },
+  "-1522949074180577234": {
+   "zh": "关",
+   "text": "Về",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text(0)"
+  },
+  "-1363892817705334325": {
+   "zh": "百科",
+   "text": "Từ điển",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/2/Select/Cover/Text"
+  },
+  "-992422525729207861": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/7/Normal/Text"
+  },
+  "-971604513867855413": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Normal/Text(big)"
+  },
+  "-860169606162118197": {
+   "zh": "于",
+   "text": "",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text (3)"
+  },
+  "-404083885246608949": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Normal/Text(big)"
+  },
+  "-353709518722594357": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Cover/Text (1)"
+  },
+  "1078146444393113646": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/6/Select/Text"
+  },
+  "1226498010865568203": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Text"
+  },
+  "2077029160554170827": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/0/Select/Cover/Text (1)"
+  },
+  "2081632768655526347": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text (1)"
+  },
+  "2335220419248384046": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/0/Normal/Text(big)"
+  },
+  "2397406383501117899": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Normal/Text(big)"
+  },
+  "2548522122987169838": {
+   "zh": "于",
+   "text": "",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text (3)"
+  },
+  "3338463948940413387": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/6/Select/Text (1)"
+  },
+  "3420703998389708846": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/0/Select/Text"
+  },
+  "3761166948242524619": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/7/Select/Text"
+  },
+  "3947610856960920011": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/8/Normal/Text"
+  },
+  "4665869171539282379": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/8/Select/Text"
+  },
+  "4736899985193601483": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Text"
+  },
+  "4965239640730077643": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Normal/Text(big)"
+  },
+  "5079800368869074990": {
+   "zh": "记",
+   "text": "",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text (3)"
+  },
+  "5570354085860116939": {
+   "zh": "百科",
+   "text": "Từ điển",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Cover/Text(0)"
+  },
+  "5856557506123237835": {
+   "zh": "人物",
+   "text": "Hồ sơ",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/0/Select/Cover/Text"
+  },
+  "6045690910836623819": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView（old）/HLayout/2/Select/Cover/Text (1)"
+  },
+  "6197993584573712843": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Text (1)"
+  },
+  "6519239604555933742": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/7/Select/Text"
+  },
+  "6754806419603056686": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/2/Normal/Text(big)"
+  },
+  "6807096981579687982": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/2/Select/Cover/Text (1)"
+  },
+  "6812567615366490158": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text (1)"
+  },
+  "7012353911925279179": {
+   "zh": "记",
+   "text": "",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text (3)"
+  },
+  "7401386011731986891": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Text"
+  },
+  "7477436052720511022": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/8/Select/Text"
+  },
+  "8061439759717665227": {
+   "zh": "日",
+   "text": "Sổ",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text(0)"
+  },
+  "8244303925344921646": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel 1/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text (1)"
+  },
+  "8422844090019383755": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Text"
+  },
+  "8873403772453882315": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text (1)"
+  },
+  "9178967622277499339": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Text"
+  },
+  "8290243507897660560": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "-6970324219545224350": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     8,
+     32
+    ],
+    "m_FontData.m_MaxSize": [
+     107,
+     80
+    ]
+   },
+   "path": "search evidence bar / AnalyzeTitleText (evidence title)"
+  },
+  "-4797206942467983664": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     10,
+     43
+    ]
+   },
+   "path": "AnalyzeView / AnalyzeTitleText (evidence title)"
+  },
+  "-7221403040750073397": {
+   "set": {
+    "m_FontData.m_FontSize": [
+     200,
+     110
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/NameText"
+  },
+  "-5545010325351527989": {
+   "set": {
+    "m_SizeDelta.x": [
+     300.0,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/NameText (rect)"
+  },
+  "-6888877425290868277": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/UnLock/UnLockCharacterName"
+  },
+  "4135526029928008139": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/UnLock/UnLockCharacterName (rect)"
+  },
+  "-6756310080026712018": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     1,
+     80
+    ],
+    "m_FontData.m_VerticalOverflow": [
+     1,
+     0
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/Right/Name/SurnameText"
+  },
+  "-3686771277875845074": {
+   "set": {
+    "m_SizeDelta.x": [
+     312.225341796875,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/Right/Name/SurnameText (rect)"
+  },
+  "-4383995807696975413": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName"
+  },
+  "-3423570434190308917": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName (rect)"
+  },
+  "-3086549335028233781": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     1,
+     80
+    ],
+    "m_FontData.m_VerticalOverflow": [
+     1,
+     0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/Right/Name/SurnameText"
+  },
+  "-2903254142985664053": {
+   "set": {
+    "m_SizeDelta.x": [
+     312.225341796875,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/Right/Name/SurnameText (rect)"
+  },
+  "-2387120194031089205": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     1,
+     80
+    ],
+    "m_FontData.m_VerticalOverflow": [
+     1,
+     0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/SurnameText"
+  },
+  "-2318276177613714997": {
+   "set": {
+    "m_SizeDelta.x": [
+     300.0,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/SurnameText (rect)"
+  },
+  "-1777238500721718837": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/Select/SelectCharacterName"
+  },
+  "5359130447390804427": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/Select/SelectCharacterName (rect)"
+  },
+  "-1436600177188476882": {
+   "set": {
+    "m_FontData.m_FontSize": [
+     200,
+     110
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/Right/Name/SurnameText/NameText"
+  },
+  "1051095553019078702": {
+   "set": {
+    "m_SizeDelta.x": [
+     304.6380615234375,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/Right/Name/SurnameText/NameText (rect)"
+  },
+  "-976121360418674642": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/CharacterLeftMenuItem/Select/SelectCharacterName"
+  },
+  "-2457467036067305426": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/CharacterLeftMenuItem/Select/SelectCharacterName (rect)"
+  },
+  "2329845893697997259": {
+   "set": {
+    "m_FontData.m_FontSize": [
+     200,
+     110
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/Right/Name/SurnameText/NameText"
+  },
+  "-3111605268006401589": {
+   "set": {
+    "m_SizeDelta.x": [
+     304.6380615234375,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/Right/Name/SurnameText/NameText (rect)"
+  },
+  "4167353646216898606": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/CharacterLeftMenuItem/UnLock/UnLockCharacterName"
+  },
+  "4397785585895270446": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/CharacterLeftMenuItem/UnLock/UnLockCharacterName (rect)"
+  },
+  "5184508324698253358": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName"
+  },
+  "-8036984011588179922": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel 1/BG/ChildViews/CharacterView/CharacterDetailView/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName (rect)"
+  },
+  "7179619664398223819": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName"
+  },
+  "-6075078674746603061": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName (rect)"
+  },
+  "8137333088637061579": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/CharacterLeftMenuItem/Select/SelectCharacterName"
+  },
+  "4622921845092813259": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/CharacterLeftMenuItem/Select/SelectCharacterName (rect)"
+  },
+  "8390070891065805259": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     29
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     58
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/CharacterLeftMenuItem/UnLock/UnLockCharacterName"
+  },
+  "7106114414160677323": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     -24.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView（old）/CharacterDetailView/CharacterLeftMenuItem/UnLock/UnLockCharacterName (rect)"
+  },
+  "-4302955605919102517": {
+   "zh": "图册",
+   "text": "Album câu chuyện",
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/Bottom/TitleIText (the child label is folded in: the longer Vietnamese title ran under it)"
+  },
+  "-664901780574729781": {
+   "zh": " 故事",
+   "text": "",
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/Bottom/TitleIText/TitleIText (1)"
+  },
+  "-1631180341134833548": {
+   "set": {
+    "m_FontData.m_HorizontalOverflow": [
+     1,
+     0
+    ],
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     2,
+     24
+    ]
+   },
+   "path": "game over / Txt_DescPart1 (ending summary line)"
+  },
+  "8911924841516864538": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     1,
+     60
+    ],
+    "m_FontData.m_MaxSize": [
+     160,
+     140
+    ],
+    "m_FontData.m_HorizontalOverflow": [
+     1,
+     0
+    ]
+   },
+   "path": "ChapterEndPanel/BgImg/Chaptertitle/TitleText"
+  },
+  "1451910711889400858": {
+   "set": {
+    "m_SizeDelta.x": [
+     1800.0,
+     1680.0
+    ]
+   },
+   "path": "ChapterEndPanel/BgImg/Chaptertitle/TitleText (rect)"
+  },
+  "-851537241707801574": {
+   "zh": "🈚️五维能力评估",
+   "text": "Đánh giá năng lực",
+   "path": "ChapterEndPanel/Center/titileImage/abilityText"
+  },
+  "-1333721188293110758": {
+   "set": {
+    "m_SizeDelta.x": [
+     800.0,
+     460.0
+    ]
+   },
+   "path": "ChapterEndPanel/Center/titileImage/abilityText (rect)"
+  },
+  "1150839002142675861": {
+   "zh": "还有更多                                                 期待你的探索！",
+   "text": "Còn nhiều điều chờ anh khám phá:",
+   "set": {
+    "m_FontData.m_Alignment": [
+     4,
+     1
+    ]
+   },
+   "path": "ConfirmPanel_QuitGame/BGImg/ContentText"
+  },
+  "4028943954214130581": {
+   "set": {
+    "m_SizeDelta.y": [
+     70.0,
+     120.0
+    ]
+   },
+   "path": "ConfirmPanel_QuitGame/BGImg/ContentText (rect)"
+  },
+  "7134774657444615061": {
+   "set": {
+    "m_FontData.m_Alignment": [
+     4,
+     7
+    ]
+   },
+   "path": "ConfirmPanel_QuitGame/BGImg/ContentText/Text (1)"
+  }
+ },
+ "assets__resources_profabs_m_ui.bundle": {
+  "-8815811369549616858": {
+   "zh": "人物",
+   "text": "Hồ sơ",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Cover/Text(0)"
+  },
+  "-6156869253201516250": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Normal/Text(big)"
+  },
+  "-5746255940079769306": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Cover/Text (1)"
+  },
+  "-4183877965232723674": {
+   "zh": "物品",
+   "text": "Hộp",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Cover/Text(0)"
+  },
+  "-3768850847756113626": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Text (1)"
+  },
+  "-3661683475913692890": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Cover/Text (1)"
+  },
+  "-3349719422928344794": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Text (1)"
+  },
+  "-2804110382210406106": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Cover/Text (1)"
+  },
+  "-2639175037908539098": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Normal/Text(big)"
+  },
+  "-2334117298918643418": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Normal/Text(big)"
+  },
+  "-2002631290728863450": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Text"
+  },
+  "-662116145249244890": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Text"
+  },
+  "1737408461343107366": {
+   "zh": "关",
+   "text": "Về",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text(0)"
+  },
+  "2504772106104304991": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "AccountPanel/BG/ChildViews/FileMainView/Content/4/desc/Image"
+  },
+  "3068745764987152678": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Text"
+  },
+  "3381270329084553510": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Text"
+  },
+  "3579719331290360102": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text (1)"
+  },
+  "4401785389369403686": {
+   "zh": "匣",
+   "text": "Vật phẩm",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/1/Select/Text (1)"
+  },
+  "4458081516195883302": {
+   "zh": "典",
+   "text": "Bách khoa",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Text (1)"
+  },
+  "5506525284476987686": {
+   "zh": "日",
+   "text": "Sổ",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text(0)"
+  },
+  "5672063407492573478": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Normal/Text(big)"
+  },
+  "6226297223919773990": {
+   "zh": "记",
+   "text": "",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/6/Select/Cover/Text (3)"
+  },
+  "6483909367259474214": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Normal/Text(big)"
+  },
+  "6581884377745487199": {
+   "zh": "簿",
+   "text": "Nhật ký",
+   "path": "AccountPanel/BG/ChildViews/FileMainView/Content/5/desc/Image"
+  },
+  "8262398267661166886": {
+   "zh": "百科",
+   "text": "Từ điển",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/2/Select/Cover/Text(0)"
+  },
+  "8481041293308471590": {
+   "zh": "我",
+   "text": "Tôi",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text (1)"
+  },
+  "8583692160339290406": {
+   "zh": "于",
+   "text": "",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/8/Select/Cover/Text (3)"
+  },
+  "9143896812092598566": {
+   "zh": "志",
+   "text": "Nhân vật",
+   "path": "FileDataPanel/BG/ChildViews/FileMainView/HLayout/0/Select/Text"
+  },
+  "-7649779055373479077": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     10,
+     43
+    ]
+   },
+   "path": "AnalyzeView / AnalyzeTitleText (evidence title)"
+  },
+  "-2825783778209421018": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     24
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     48
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/UnLock/UnLockCharacterName"
+  },
+  "-1629643898834704090": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     1,
+     80
+    ],
+    "m_FontData.m_VerticalOverflow": [
+     1,
+     0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/SurnameText"
+  },
+  "-1229486221844797146": {
+   "set": {
+    "m_SizeDelta.x": [
+     300.0,
+     440.0
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/SurnameText (rect)"
+  },
+  "4336675819295746342": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     24
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     48
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/Select/SelectCharacterName"
+  },
+  "5281600541723470118": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     0,
+     24
+    ],
+    "m_FontData.m_MaxSize": [
+     60,
+     48
+    ]
+   },
+   "path": "FileDataPanel/BG/ChildViews/CharacterView/CharacterDetailView/MenuPanel/CharacterLeftMenuItem/PointerHover/PointerHoverCharacterName"
+  },
+  "7809914126717395709": {
+   "set": {
+    "m_FontData.m_HorizontalOverflow": [
+     1,
+     0
+    ],
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     2,
+     14
+    ],
+    "m_FontData.m_MaxSize": [
+     56,
+     26
+    ]
+   },
+   "path": "game over / Txt_DescPart1 (ending summary line)"
+  }
+ },
+ "assets__resources_mainpanelv3.bundle": {
+  "-9180357016114634596": {
+   "zh": "真探·排行榜",
+   "text": "Xếp hạng",
+   "path": "MainPanelV3/V3 Menu/Menu/ButtonGroup/真探音乐馆/真探·排行榜"
+  },
+  "-8411204445990035300": {
+   "zh": "确认",
+   "text": "OK",
+   "path": "MainPanelV3/V3 Menu/Menu/ShortcutHint/ENTER/确认"
+  },
+  "-4590550140981223268": {
+   "zh": "「故事线」",
+   "text": "«Cốt truyện»",
+   "path": "MainPanelV3/V3 Menu/Menu/Upper/故事线/故事线"
+  },
+  "-3875135496949997412": {
+   "zh": "退出游戏",
+   "text": "Thoát",
+   "path": "MainPanelV3/V3 Menu/Menu/Footer/退出游戏/退出游戏"
+  },
+  "-3841741776639762276": {
+   "zh": "继续游戏",
+   "text": "Chơi tiếp",
+   "path": "MainPanelV3/V3 Menu/Menu/Upper/开始游戏/开始游戏"
+  },
+  "4147422890012237980": {
+   "zh": "真探·典藏馆",
+   "text": "Sưu tầm",
+   "path": "MainPanelV3/V3 Menu/Menu/ButtonGroup/真探典藏馆/真探典藏馆"
+  },
+  "6802000372477845660": {
+   "zh": "选择",
+   "text": "Chọn",
+   "path": "MainPanelV3/V3 Menu/Menu/ShortcutHint/TAB/选择"
+  },
+  "7747878030745723036": {
+   "zh": "真探·资料库",
+   "text": "Kho tư liệu",
+   "path": "MainPanelV3/V3 Menu/Menu/ButtonGroup/真探资料库/真探资料库"
+  },
+  "8995063027402268828": {
+   "zh": "游戏设置",
+   "text": "Thiết lập",
+   "path": "MainPanelV3/V3 Menu/Menu/Footer/游戏设置/游戏设置"
+  }
+ },
+ "assets__resources_mainpanelv2.bundle": {
+  "-4325551398648186390": {
+   "zh": "退出游戏",
+   "text": "Thoát",
+   "path": "MainPanelV2/V2 Menu/Menu/Footer/退出游戏/退出游戏"
+  },
+  "-1791795774592615958": {
+   "zh": "选择",
+   "text": "Chọn",
+   "path": "MainPanelV2/V2 Menu/Menu/ShortcutHint/TAB/选择"
+  },
+  "-1350671847359415830": {
+   "zh": "确认",
+   "text": "OK",
+   "path": "MainPanelV2/V2 Menu/Menu/ShortcutHint/ENTER/确认"
+  },
+  "700957483446794730": {
+   "zh": "游戏设置",
+   "text": "Thiết lập",
+   "path": "MainPanelV2/V2 Menu/Menu/Footer/游戏设置/游戏设置"
+  },
+  "7836747497530685930": {
+   "zh": "继续游戏",
+   "text": "Chơi tiếp",
+   "path": "MainPanelV2/V2 Menu/Menu/Upper/开始游戏/开始游戏"
+  }
+ },
+ "assets__resources_profabs_newdetectivemoment.bundle": {
+  "7016581725471591144": {
+   "set": {
+    "m_fontSize": [
+     72.0,
+     56.0
+    ],
+    "m_fontSizeBase": [
+     72.0,
+     56.0
+    ],
+    "m_characterSpacing": [
+     35.0,
+     4.0
+    ],
+    "m_enableWordWrapping": [
+     0,
+     1
+    ]
+   }
+  },
+  "-6114557395092354328": {
+   "set": {
+    "m_fontSize": [
+     72.0,
+     56.0
+    ],
+    "m_fontSizeBase": [
+     72.0,
+     56.0
+    ],
+    "m_characterSpacing": [
+     35.0,
+     4.0
+    ],
+    "m_enableWordWrapping": [
+     0,
+     1
+    ]
+   }
+  },
+  "25797984659786472": {
+   "set": {
+    "m_fontSize": [
+     72.0,
+     56.0
+    ],
+    "m_fontSizeBase": [
+     72.0,
+     56.0
+    ],
+    "m_characterSpacing": [
+     35.0,
+     4.0
+    ],
+    "m_enableWordWrapping": [
+     0,
+     1
+    ]
+   }
+  },
+  "-2526631148542932248": {
+   "set": {
+    "m_fontSize": [
+     72.0,
+     56.0
+    ],
+    "m_fontSizeBase": [
+     72.0,
+     56.0
+    ],
+    "m_characterSpacing": [
+     35.0,
+     4.0
+    ],
+    "m_enableWordWrapping": [
+     0,
+     1
+    ]
+   }
+  },
+  "3077423347759532776": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     1020.0
+    ]
+   }
+  },
+  "8402980985420270312": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     1020.0
+    ]
+   }
+  },
+  "-2033282778709275928": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     1020.0
+    ]
+   }
+  },
+  "308559565995461352": {
+   "set": {
+    "m_SizeDelta.x": [
+     0.0,
+     1020.0
+    ]
+   }
+  },
+  "-9157634648210978072": {
+   "set": {
+    "m_fontSize": [
+     96.0,
+     72.0
+    ],
+    "m_fontSizeBase": [
+     96.0,
+     72.0
+    ],
+    "m_characterSpacing": [
+     35.0,
+     4.0
+    ],
+    "m_enableWordWrapping": [
+     0,
+     1
+    ]
+   }
+  },
+  "-5798987028807071000": {
+   "set": {
+    "m_SizeDelta.x": [
+     1550.0,
+     2600.0
+    ]
+   }
+  },
+  "3922492038343838440": {
+   "set": {
+    "m_SizeDelta.x": [
+     200.0,
+     700.0
+    ]
+   }
+  }
+ },
+ "assets__resources_profabs_minigame.bundle": {
+  "-4445000317970104722": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "8581700908971364266": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "7140969304331347219": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "2146089714171705918": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "7161856887339362190": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "-1052085000792402992": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "7926120911920285684": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "2460575208490239458": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "-967840944324408504": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "337299537666606083": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  },
+  "-456986535947635262": {
+   "zh": "解密时刻",
+   "text": "Giờ giải mã"
+  }
+ },
+ "assets__resources_profabs_ui_ranking.bundle": {
+  "-8964776113911971957": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (11)/rolename"
+  },
+  "-8716424792363581557": {
+   "set": {
+    "m_FontData.m_FontSize": [
+     200,
+     110
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/bigname/NameText"
+  },
+  "-6797256158198906997": {
+   "set": {
+    "m_SizeDelta.x": [
+     300.0,
+     440.0
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/bigname/NameText (rect)"
+  },
+  "-8549808589556957301": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (13)/rolename"
+  },
+  "-4132980753451848551": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "roleItem/rolename"
+  },
+  "-3319292007652081781": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (12)/rolename"
+  },
+  "894729475190079371": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (5)/rolename"
+  },
+  "1193205168602464139": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (7)/rolename"
+  },
+  "3655301615356526475": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem/rolename"
+  },
+  "5666117440522862475": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (4)/rolename"
+  },
+  "6461222589276798859": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (1)/rolename"
+  },
+  "6504087945841262475": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (8)/rolename"
+  },
+  "7369542509679787915": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (9)/rolename"
+  },
+  "7582329538127773579": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (6)/rolename"
+  },
+  "7918141020513746827": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (3)/rolename"
+  },
+  "8588452774838910859": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (10)/rolename"
+  },
+  "8644950806202335115": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     1,
+     80
+    ],
+    "m_FontData.m_VerticalOverflow": [
+     1,
+     0
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/bigname/SurnameText"
+  },
+  "-4783500491766382709": {
+   "set": {
+    "m_SizeDelta.x": [
+     300.0,
+     440.0
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/bigname/SurnameText (rect)"
+  },
+  "8783032954748583819": {
+   "set": {
+    "m_FontData.m_BestFit": [
+     0,
+     1
+    ],
+    "m_FontData.m_MinSize": [
+     5,
+     25
+    ]
+   },
+   "path": "LeaderboardDetailPanel/BG/Scroll View_role/Viewport/Content/roleItem (2)/rolename"
+  }
+ },
+ "assets__resources_profabs_m_ui_ranking.bundle": {}
+}

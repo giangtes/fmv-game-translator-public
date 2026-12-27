@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.venv/
+venv/
+cache/
+out_vi/
+out_en/
+out_vi_*/
+out_en_*/
+*.dll
+*.bak
+.DS_Store

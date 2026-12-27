@@ -1,0 +1,43 @@
+# Hoa Man Lau (huamanlou) - Text & Name Replacements
+# Fixes machine-translated English names for Liu Qishuang (柳欺霜 / Liễu Khi Sương)
+# You can add your own rules below (one per line).
+# Formats:
+#   exact=replacement        (case-sensitive literal)
+#   ci:text=replacement      (case-insensitive literal)
+#   re:pattern=replacement   (case-sensitive regex)
+#   rei:pattern=replacement  (case-insensitive regex)
+
+Senior SisterLiu Qishuang=Senior Sister Liu Qishuang
+ci:the girl who can deceive the frost=Qishuang
+ci:the girl who bullies frost=Qishuang
+ci:this girl who bullies frost=Qishuang
+ci:girl who bullies frost=Qishuang
+ci:bully and bully frost=bully Qishuang
+ci:Do your best to deceive the frost=Do your best, Qishuang
+ci:At least deceive the frost=At least Qishuang
+ci:deceive the frost=Qishuang
+ci:deceiving frost=Qishuang
+ci:Defying Frost Senior Sister=Senior Sister Qishuang
+ci:Defying Frost=Qishuang
+ci:Bullying Frost Girl=Miss Qishuang
+ci:Bullying Frost=Liu Qishuang
+ci:Bully Frost=Liu Qishuang
+ci:Deception Frost=Qishuang
+ci:the Frost Maiden=Miss Qishuang
+ci:Frost Maiden=Miss Qishuang
+ci:the Frost Girl=Miss Qishuang
+ci:Frost Girl=Miss Qishuang
+ci:Miss Frost=Miss Qishuang
+ci:Frost Sister=Sister Qishuang
+ci:Frost Master=Master Qishuang
+ci:Frost Dance=Qishuang
+ci:Frostbite=Qishuang
+ci:Frosty=Qishuang
+ci:the bullying girl=Miss Qishuang
+ci:Bullying girl=Miss Qishuang
+ci:the bullying sister=Senior Sister Qishuang
+ci:What's wrong with the frost=What's wrong with Qishuang
+ci:Let the Frost=Let Qishuang
+ci:The Frost has=Qishuang has
+ci:with frost=with Qishuang
+re:\bFrost\b=Qishuang

@@ -1,0 +1,6 @@
+{
+ "_comment": "Cues for text burned into the video, applied when patching: {video: [[start, end, Vietnamese text]]}. Mov_04_107_00 opens with Minh Lan's name card (明兰 · 上海兴帮 大当家), between the first two lines.",
+ "Mov_04_107_00": [
+  ["00:00:00,650", "00:00:02,400", "<b>Minh Lan — Đại đương gia Hưng bang Thượng Hải</b>"]
+ ]
+}

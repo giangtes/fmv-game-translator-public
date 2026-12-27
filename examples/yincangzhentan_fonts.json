@@ -1,0 +1,17 @@
+{
+ "source_bundle": "assets__resources_font.bundle",
+ "map": {
+  "MiSans-Light": "TaipeiSansTCBeta-Light",
+  "MiSans-Normal": "TaipeiSansTCBeta-Light",
+  "MiSans-Regular": "TaipeiSansTCBeta-Regular",
+  "misans-Medium": "TaipeiSansTCBeta-Regular",
+  "MiSans-Semibold": "TaipeiSansTCBeta-Bold",
+  "MiSans-Heavy": "TaipeiSansTCBeta-Bold",
+  "汇文明朝体": "SourceHanSerifSC-Regular",
+  "YinmiDiaryBrush-Regular": "SourceHanSerifSC-Regular",
+  "ZiKuTangQingKaiJF": "SourceHanSerifSC-Medium",
+  "JINZISHEJingji-Regular_1.201": "SourceHanSerifSC-Bold",
+  "ThePeakFontPlus_V1_001": "SourceHanSerifSC-Heavy",
+  "Westgate-Bold": "TaipeiSansTCBeta-Bold"
+ }
+}

@@ -1,0 +1,49 @@
+# FMV / Narrative Game Localization Glossary & Relationship Matrix Template
+# Adapt this file for each game before running scripts/translate_fmv_srt.py.
+
+game_title: "<Game Title (e.g., Hua Manlou / 花满楼)>"
+style: "cotrang"         # Options: cotrang | modern | xianxia | western | <path/to/custom.md>
+source_lang: "auto"      # Options: auto | zh | en
+setting: "<Brief genre, era, and story premise so the LLM stays in-world>"
+
+# Optional deterministic replacements applied BEFORE sending text to the LLM
+# (also auto-derived from characters[].mt_bugs -> en/vi unless --no-pre-normalize is passed)
+pre_replace:
+  - from: "<Known broken MT phrase (e.g., Bullying Frost)>"
+    to: "<Canonical clean name/term (e.g., Liu Qishuang)>"
+
+characters:
+  - cn: "<Original Name (CN or EN)>"
+    gender: "<MALE | FEMALE>"
+    role: "<protagonist | senior sister | maid | boss | rival ...>"
+    en: "<Target English Name (short form)>"
+    vi: "<Target Vietnamese Name (short form / xưng hô)>"
+    mt_bugs:
+      - "<Known machine-translation mistranslation to catch & fix>"
+
+# Explicit A -> B pronoun matrix prevents pronoun drift across long scenes
+relationships:
+  - from: "<Character A (or Protagonist)>"
+    to: "<Character B>"
+    vi_self: "<e.g., ta / tại hạ / anh / em / tôi>"
+    vi_other: "<e.g., cô nương / sư tỷ / em / sếp / anh>"
+    note: "<e.g., formal early game, shifts to huynh/muội after trust builds>"
+
+titles_and_places:
+  - src: "<Original CN or EN term>"
+    en: "<Natural English term>"
+    vi: "<Natural Vietnamese term>"
+
+forbidden_terms_vi:
+  - "ok"
+  - "okay"
+  - "boss"
+  # For cotrang/xianxia also forbid: "bạn", "mình", "sếp"
+
+style_rules:
+  vi:
+    - "Target <= 20 CPS and <= 42 chars/line (max 2 lines) for FMV reading speed."
+    - "Follow the relationship pronoun matrix consistently."
+  en:
+    - "Fix broken MT grammar and add natural punctuation."
+    - "Keep character names and honorifics consistent."

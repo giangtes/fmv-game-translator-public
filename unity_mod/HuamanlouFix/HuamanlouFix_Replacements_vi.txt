@@ -1,0 +1,63 @@
+# Hoa Man Lau (huamanlou) - Vietnamese UI & Dialogue Option Name Replacements
+# Applied automatically when game language is Vietnamese (vn).
+# Converts Pinyin / English character & place names on UI nameplates and dialogue options into Hán-Việt.
+# Formats:
+#   exact=replacement        (case-sensitive literal)
+#   ci:text=replacement      (case-insensitive literal)
+#   re:pattern=replacement   (case-sensitive regex)
+#   rei:pattern=replacement  (case-insensitive regex)
+
+# Full character names (longest first)
+ci:Liu Qishuang=Liễu Khi Sương
+ci:Liu Qi Shuang=Liễu Khi Sương
+ci:Bullying Frost Girl=Khi Sương cô nương
+ci:Bullying Frost=Liễu Khi Sương
+ci:Bully Frost=Liễu Khi Sương
+ci:Deception Frost=Liễu Khi Sương
+ci:Defying Frost=Liễu Khi Sương
+ci:Li Wuyou=Lý Vô Ưu
+ci:Li Wu You=Lý Vô Ưu
+ci:Zong Feiyan=Tông Phi Nghiên
+ci:Zong Fei Yan=Tông Phi Nghiên
+ci:Su Ying=Tô Anh
+ci:Ping Yang=Bình Dương
+ci:Pingyang=Bình Dương
+ci:Miao Qing=Diệu Thanh
+ci:Miaoqing=Diệu Thanh
+
+# Short names / nicknames (word-boundary safe)
+rei:\bQishuang\b=Khi Sương
+rei:\bQi Shuang\b=Khi Sương
+rei:\bWuyou\b=Vô Ưu
+rei:\bWu You\b=Vô Ưu
+rei:\bFeiyan\b=Phi Nghiên
+rei:\bXiaoyan\b=Tiểu Nghiên
+rei:\bXiao Yan\b=Tiểu Nghiên
+rei:\bA[- ]?Ying\b=A Anh
+rei:\bAying\b=A Anh
+rei:\bMumu\b=Mộc Mộc
+rei:\bMu Mu\b=Mộc Mộc
+rei:\bBrother Ping\b=Bình huynh
+rei:\bOld Liu\b=Lão Lưu
+rei:\bLao Liu\b=Lão Lưu
+rei:\bBrother Liu\b=Lưu huynh
+rei:\bManager Liu\b=Lưu quản sự
+rei:\bSister Li\b=Lý tỷ
+rei:\bAlang\b=A Lang
+
+# Places & factions
+ci:Hua Manlou=Hoa Mãn Lâu
+ci:Huamanlou=Hoa Mãn Lâu
+ci:Changlefang=Trường Lạc Phường
+ci:Baopu Academy=Bão Phác Thư Viện
+ci:Wei Kingdom=Ngụy quốc
+ci:Ling Kingdom=Lăng quốc
+
+# Fix standalone VN MT name glitches if any appear on UI tags
+rei:^sương mù$=Liễu Khi Sương
+rei:^bắt nạt sương$=Liễu Khi Sương
+
+# Fix developer VN UI MT title glitch
+ci:Trưởng kho=Ông chủ
+Chưởng quỹ=Ông chủ
+chưởng quỹ=ông chủ
