@@ -4,7 +4,7 @@ Chunked, sliding-window FMV & game subtitle translator orchestrating `omp -p`.
 
 Supports:
 - Subtitle formats: .srt, .vtt, and .ass/.ssa (lossless timing, headers, styles, outer tags & ASS override blocks)
-- Source languages: Chinese (`zh`) and English (`en`), with automatic detection (`--source-lang auto`)
+- Source languages: Chinese (`zh`), Japanese (`ja`) and English (`en`), with automatic detection (`--source-lang auto`)
 - Output modes: `bilingual` (polished EN + VI) or `vi-only` (VI only — ~45% fewer output tokens)
 - Genre style guides: `cotrang`, `modern`, `xianxia`, `western`, or any custom `.md` file
 - Deterministic pre-normalization of known MT garbage (`pre_replace` / `characters[].mt_bugs` in `glossary.yaml`) before LLM calls
@@ -39,6 +39,8 @@ ASS_LEAD_TAGS_RE = re.compile(r"^((?:\{[^}]*\})+)")
 
 ANSI_RE = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+HIRAGANA_RE = re.compile(r"[ぁ-ゖ]")
+KANA_RE = re.compile(r"[ぁ-ゖァ-ヺｦ-ﾝ]")  # letters only: "ー" and "・" also turn up outside Japanese
 
 PLACEHOLDER_RE = re.compile(
     r"(\{\{[^{}]+\}\}|\{[A-Za-z0-9_.:-]+\}|%(?:\([A-Za-z0-9_]+\))?[-+#0 ]*\d*(?:\.\d+)?[sdifuxX])"
@@ -61,9 +63,25 @@ DEFAULT_STYLE_DICTS: Dict[Tuple[str, str], str] = {
     ("modern", "en"): "modern_en_slang_vi.tsv",
     ("western", "en"): "modern_en_slang_vi.tsv",
     ("western", "zh"): "modern_slang_zh_vi.tsv",
+    ("japanese-modern", "ja"): "modern_slang_ja_vi.tsv",
+    ("modern", "ja"): "modern_slang_ja_vi.tsv",
+    ("western", "ja"): "modern_slang_ja_vi.tsv",
 }
+SOURCE_LANGS = ("zh", "ja", "en")
+SOURCE_NAMES = {"zh": "original Chinese", "ja": "original Japanese", "en": "English"}
+# What a Japanese line itself says about its speaker, and the mistakes models make when they read it as Chinese.
+JA_SOURCE_NOTES = [
+    "JAPANESE SOURCE NOTES:",
+    "- Subjects are usually dropped. Work out who acts from the verb: ~てくれる / ~てもらう (done for the speaker), ~てあげる (done by the speaker), ~たい (the speaker wants), 尊敬語 (the other person acts), 謙譲語 (the speaker acts).",
+    "- Speaker clues: 俺 / 僕 / ぜ / ぞ lean male, あたし / わよ / かしら lean female, 私 is neutral. They are clues only; the glossary's gender wins.",
+    "- です・ます or keigo versus plain speech shows distance or rank. Change the Vietnamese address pair only where the relationship really changes, not at every switch of verb ending.",
+    "- Names: use the glossary form, otherwise Hepburn romaji without macrons, family name first (佐藤 → Sato). Never give a Japanese name a Hán-Việt reading.",
+    "- Kanji words are not Chinese words: 大丈夫 = ổn / không sao, 勉強 = học, 手紙 = lá thư, 娘 = con gái, 我慢 = chịu đựng.",
+    "- The predicate and the negation come last, so read a sentence that runs over several cues to its end before translating its first cue.",
+    "- Leave no kana or kanji in the Vietnamese.",
+]
 
-KNOWN_STYLES = ("cotrang", "modern", "xianxia", "western")
+KNOWN_STYLES = ("cotrang", "modern", "xianxia", "western", "korean-modern", "japanese-modern")
 
 PRINT_LOCK = threading.Lock()
 
@@ -74,11 +92,23 @@ def log(msg: str) -> None:
 
 
 def detect_text_encoding(path: Path) -> str:
-    head = path.read_bytes()[:4]
+    data = path.read_bytes()
+    head = data[:4]
     if head.startswith(b"\xff\xfe") or head.startswith(b"\xfe\xff"):
         return "utf-16"
     if head.startswith(b"\xef\xbb\xbf"):
         return "utf-8-sig"
+    try:
+        data.decode("utf-8")
+    except UnicodeDecodeError:
+        # Older Japanese games ship Shift_JIS. Hiragana tells it from GBK, which cp932 can also decode, as gibberish.
+        try:
+            text = data.decode("cp932")
+        except UnicodeDecodeError:
+            return "utf-8"
+        wide = [ch for ch in text if not ch.isascii()]
+        if wide and len(HIRAGANA_RE.findall(text)) / len(wide) >= 0.1:
+            return "cp932"
     return "utf-8"
 
 
@@ -487,7 +517,11 @@ def detect_source_lang(cues: List[Dict[str, Any]]) -> str:
     if not sample.strip():
         return "en"
     cjk = len(CJK_RE.findall(sample))
+    kana = len(KANA_RE.findall(sample))
     non_ws = len(re.sub(r"\s+", "", sample))
+    # Chinese subtitles can carry a stray の or a Japanese name, so kana must be a real share of the text
+    if (cjk + kana) / non_ws >= 0.2 and kana / (cjk + kana) >= 0.15:
+        return "ja"
     return "zh" if (non_ws > 0 and cjk / non_ws >= 0.2) else "en"
 
 
@@ -645,7 +679,9 @@ def resolve_style(style_arg: str, source_lang: str = "zh") -> Tuple[str, str, Op
     key = style_arg.strip().lower()
     preset = STYLES_DIR / f"{key}.md"
     if preset.exists():
-        dict_name = DEFAULT_STYLE_DICTS.get((key, source_lang)) or DEFAULT_STYLE_DICTS.get((key, "zh"))
+        dict_name = DEFAULT_STYLE_DICTS.get((key, source_lang))
+        if dict_name is None and source_lang != "ja":  # Chinese terms mislead on Japanese kanji
+            dict_name = DEFAULT_STYLE_DICTS.get((key, "zh"))
         default_dict = (DICTS_DIR / dict_name) if dict_name else None
         if default_dict is not None and not default_dict.exists():
             default_dict = None
@@ -739,16 +775,16 @@ def build_prompt(
     lines_json = json.dumps(payload, ensure_ascii=False)
 
     if mode == "vi-only":
-        src_desc = "original Chinese" if source_lang == "zh" else "English"
+        src_desc = SOURCE_NAMES.get(source_lang, "English")
         task_line = (
             f"Translate the {src_desc} subtitle lines into natural Vietnamese (\"vi\") "
             "strictly matching the style guide, relationship pronouns, and FMV subtitle reading speed."
         )
         schema_line = '- Each object must have exact keys: {"id": <int>, "vi": "<string>"}.'
     else:
-        if source_lang == "zh":
+        if source_lang in ("zh", "ja"):
             task_line = (
-                "Translate the original Chinese subtitle lines into TWO languages simultaneously:\n"
+                f"Translate the {SOURCE_NAMES[source_lang]} subtitle lines into TWO languages simultaneously:\n"
                 '1. "en": Natural, idiomatic English matching the style guide and game genre.\n'
                 '2. "vi": Natural Vietnamese strictly matching the style guide, relationship pronouns, and FMV reading speed.'
             )
@@ -771,6 +807,9 @@ def build_prompt(
         glossary_text.strip(),
         "",
     ]
+
+    if source_lang == "ja":
+        parts.extend([*JA_SOURCE_NOTES, ""])
 
     if dict_hits:
         parts.append("MATCHED DICTIONARY HINTS (for terms appearing in this chunk only):")
@@ -843,6 +882,9 @@ def call_omp(
                     tok_err_vi = validate_cue_tokens(src, item["vi"])
                     if tok_err_vi:
                         raise ValueError(f"vi id={idx} {tok_err_vi}")
+                    # the last attempt passes, so one stubborn line cannot fail a file; qa_check_srt.py reports it
+                    if attempt < retries and KANA_RE.search(item["vi"]):
+                        raise ValueError(f"vi id={idx} still contains Japanese kana")
                     if mode == "bilingual":
                         if not item["en"]:
                             raise ValueError(f"Empty 'en' translation at id={idx}")
@@ -1163,9 +1205,9 @@ def main() -> int:
     ap.add_argument("--cache-dir", required=True)
     ap.add_argument("--glossary", required=True)
     ap.add_argument("--mode", default="bilingual", choices=["bilingual", "vi-only"])
-    ap.add_argument("--style", default="", help="Style preset (cotrang|modern|xianxia|western) or path to .md")
+    ap.add_argument("--style", default="", help="Style preset (cotrang|modern|xianxia|western|korean-modern|japanese-modern) or path to .md")
     ap.add_argument("--game-title", default="", help="Game title (defaults to game_title in glossary.yaml)")
-    ap.add_argument("--source-lang", default="", choices=["", "auto", "zh", "en"])
+    ap.add_argument("--source-lang", default="", choices=["", "auto", *SOURCE_LANGS])
     ap.add_argument(
         "--dict",
         action="append",
@@ -1215,10 +1257,10 @@ def main() -> int:
     style_arg = args.style.strip() or extract_yaml_scalar(glossary_text, "style") or "cotrang"
     game_title = args.game_title.strip() or extract_yaml_scalar(glossary_text, "game_title") or in_dir.parent.name
     source_lang_opt = args.source_lang.strip() or extract_yaml_scalar(glossary_text, "source_lang") or "auto"
-    if source_lang_opt not in ("auto", "zh", "en"):
+    if source_lang_opt not in ("auto", *SOURCE_LANGS):
         source_lang_opt = "auto"
 
-    # Detect corpus source language once for auto-selecting the right built-in dictionary (ZH vs EN)
+    # Detect corpus source language once for auto-selecting the right built-in dictionary (ZH, JA or EN)
     detected_corpus_lang = source_lang_opt
     if detected_corpus_lang == "auto":
         sample_cues: List[Dict[str, Any]] = []
@@ -1228,6 +1270,8 @@ def main() -> int:
             if len(sample_cues) >= 60:
                 break
         detected_corpus_lang = detect_source_lang(sample_cues)
+        if detected_corpus_lang == "ja":  # a short scene may hold only kanji (了解) and would be taken for Chinese
+            source_lang_opt = "ja"
 
     style_name, style_text, default_dict_path = resolve_style(style_arg, source_lang=detected_corpus_lang)
 

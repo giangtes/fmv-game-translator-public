@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Pass 1 scanner for FMV & game subtitles (.srt, .vtt, .ass/.ssa):
-- Detects subtitle formats and source language (zh vs en)
+- Detects subtitle formats and source language (zh, ja or en)
 - Guesses game genre style (cotrang / xianxia / modern / western)
 - Extracts top recurring entity/character candidates and short speaker tags
 - Optionally annotates Chinese candidates with Hán-Việt readings from hanviet.csv
@@ -40,6 +40,15 @@ ZH_STOP = {
     "所以", "如果", "真的", "这么", "那么", "一下", "一点", "起来", "出来", "过来",
     "回去", "不要", "不能", "不会", "这里", "那里", "自己", "其实", "就是", "只是",
 }
+
+JA_STOP = {
+    "自分", "今日", "明日", "昨日", "本当", "大丈夫", "一緒", "何か", "時間", "最近", "全部", "全然", "絶対", "多分",
+    "今度", "先生", "先輩", "皆", "お前", "貴方", "彼女", "誰か", "意味", "気持", "仕事", "学校", "電話",
+}
+JA_NAME = re.compile(r"([一-鿿々]{1,4}|[ァ-ヺー]{2,}|[ぁ-ゖ]{2,4})(?:さん|くん|君|ちゃん|さま|様|先輩|先生)")
+JA_TERM = re.compile(r"[ァ-ヺー]{2,}(?:・[ァ-ヺー]{2,})*|[一-鿿々]{2,5}")
+# Japanese needs its own markers: 大人 is "adult" there, not a magistrate.
+JA_PERIOD_MARKERS = ["拙者", "御意", "お主", "ござる", "侍", "江戸", "幕府", "殿下", "姫様"]
 
 GENRE_MARKERS = {
     "xianxia": [
@@ -97,6 +106,9 @@ def render_hanviet(word: str, hv_map: Dict[str, List[Tuple[str, str]]]) -> str:
 
 def guess_genre(texts: List[str], src_lang: str) -> Tuple[str, Dict[str, int]]:
     joined = "\n".join(texts).lower()
+    if src_lang == "ja":
+        period = sum(joined.count(kw) for kw in JA_PERIOD_MARKERS)
+        return ("cotrang" if period >= max(3, len(texts) // 50) else "japanese-modern"), {"period": period}
     scores: Dict[str, int] = {}
     for g, kws in GENRE_MARKERS.items():
         scores[g] = sum(joined.count(kw.lower()) for kw in kws)
@@ -134,6 +146,16 @@ def scan_directory(input_dir: Path, hanviet_path: Optional[Path] = None, top_n: 
                         sub = seq[i : i + n]
                         if sub not in ZH_STOP:
                             entities[sub] += 1
+        elif src_lang == "ja":
+            if 1 <= len(t_clean) <= 6:
+                short_cues[t_clean] += 1
+            # a word before さん/くん/... is almost surely a name, so it outranks plain words of the same count
+            names = {m.group(1) for m in JA_NAME.finditer(t_clean)} - JA_STOP
+            for name in names:
+                entities[name] += 2
+            for m in JA_TERM.finditer(t_clean):
+                if m.group(0) not in JA_STOP and m.group(0) not in names:
+                    entities[m.group(0)] += 1
         else:
             words = t_clean.split()
             if 1 <= len(words) <= 3 and len(t_clean) <= 28:

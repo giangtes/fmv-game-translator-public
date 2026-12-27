@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Story-ordered zh->vi subtitle translation for YooAsset FMV games (pilot pipeline).
+"""Story-ordered zh/ko/ja->vi subtitle translation for YooAsset FMV games (pilot pipeline).
 
 Stages, all cached under --out-dir/<model-slug>/:
   1. order   follow StoryLine.csv so each scene knows the scene that leads into it
@@ -42,6 +42,12 @@ SOURCES = {
            "speaker_hint": "kính ngữ (-요, -습니다) hay nói trống không (반말), cách gọi 오빠/언니/형/누나/씨/님, "
                            "và chi tiết trong câu (너희 엄마 = 'mẹ của người nghe')",
            "conflict_hint": "(vd. người nói gọi 오빠 thì là nữ và nhỏ tuổi hơn người nghe; 형 thì là nam)"},
+    "ja": {"lang": "tiếng Nhật", "leak": "chữ kana hoặc chữ Hán", "script": r"[一-鿿々ぁ-ゖァ-ヺｦ-ﾝ]",
+           "speaker_hint": "đại từ ngôi một (俺/僕 thường là nam, あたし thường là nữ), đuôi câu (ぜ/ぞ, わよ/かしら), "
+                           "kính ngữ hay nói suồng sã, hướng hành động khi câu lược chủ ngữ (~てくれる = người khác làm cho người nói, "
+                           "~てあげる = người nói làm cho người khác), cách gọi さん/くん/ちゃん/先輩, "
+                           "và chi tiết trong câu (お母さん có thể là mẹ người nghe, còn 母 là mẹ người nói)",
+           "conflict_hint": "(vd. người nói gọi お兄ちゃん thì thường là em của người nghe; 弊社 là công ty của người nói)"},
 }
 SRC = SOURCES["zh"]
 GAME = "game trinh thám gián điệp thời Dân quốc 'Once, in Times of Chaos' (隐藏真探)"

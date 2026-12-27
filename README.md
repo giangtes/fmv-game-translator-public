@@ -1,6 +1,6 @@
 # FMV Game Translator (`fmv-game-translator` v3.3.0)
 
-Bộ công cụ dịch phụ đề game FMV & game cốt truyện (`.srt`, `.vtt`, `.ass`/`.ssa`) từ **tiếng Trung (`zh`)** hoặc **tiếng Anh (`en`)** sang **tiếng Việt (`vi-only`)** hoặc **song ngữ (`bilingual`: EN + VI)** bằng Python chuẩn (không cần cài thêm thư viện ngoài), điều phối LLM qua `omp -p` (hỗ trợ `ollama-cloud/deepseek-v4.1-flash:1017` hoặc bất kỳ model nào trong `omp`).
+Bộ công cụ dịch phụ đề game FMV & game cốt truyện (`.srt`, `.vtt`, `.ass`/`.ssa`) từ **tiếng Trung (`zh`)**, **tiếng Nhật (`ja`)** hoặc **tiếng Anh (`en`)** sang **tiếng Việt (`vi-only`)** hoặc **song ngữ (`bilingual`: EN + VI)** bằng Python chuẩn (không cần cài thêm thư viện ngoài), điều phối LLM qua `omp -p` (hỗ trợ `ollama-cloud/deepseek-v4.1-flash:1017` hoặc bất kỳ model nào trong `omp`).
 
 Được xây dựng và kiểm chứng thực tế trên ba game FMV Steam:
 - **Hoa Mãn Lâu (花满楼 / `huamanlou`)** — 610 file `.srt` (16.121 dòng thoại, cổ trang, nguồn `Str/en/` + BepInEx mod sửa font & phụ đề + UI tiếng Việt).
@@ -29,7 +29,7 @@ fmv-game-translator/
 │   ├── glossary-template.yaml    # Mẫu glossary nhân vật, giới tính, ma trận xưng hô, pre_replace
 │   ├── unity-yooasset-localization.md  # Playbook việt hoá game Unity IL2CPP + YooAsset và bài học
 │   ├── sqlite-mdb-localization.md  # Playbook game giữ chữ trong database SQLite (The Serena Villa Files)
-│   ├── styles/                   # Style guides: cotrang.md, danguo.md, modern.md, xianxia.md, western.md
+│   ├── styles/                   # Style guides: cotrang, danguo, modern, xianxia, western, korean-modern, japanese-modern
 │   └── dicts/                    # Từ điển TSV tích hợp sẵn (ZH->VI và EN-MT->VI cho từng thể loại)
 ├── unity_mod/
 │   └── HuamanlouFix/             # Mẫu plugin BepInEx 5 (C#) sửa font UGUI/AVProVideo & thay thế chuỗi UI
@@ -111,6 +111,21 @@ python3 scripts/translate_fmv_srt.py \
   --scene-card \
   --workers 8
 ```
+
+**Trường hợp C — Game tiếng Nhật (`ja`):**
+```bash
+python3 scripts/translate_fmv_srt.py \
+  --input-dir /path/to/Subtitles/Ja \
+  --out-vi ./out_vi \
+  --cache-dir ./cache \
+  --glossary ./glossary.yaml \
+  --mode vi-only \
+  --style japanese-modern \
+  --source-lang ja \
+  --scene-card \
+  --workers 8
+```
+File Shift_JIS được đọc trực tiếp. Tên người Nhật dùng romaji (`佐藤` → `Sato`), nên hãy ghi cách đọc đúng vào `glossary.yaml`. Câu còn sót kana được dịch lại; câu nào vẫn sót thì `qa_check_srt.py` liệt kê. Game Unity theo cốt truyện dùng `story_translate.py --source-lang ja --style references/styles/japanese-modern.md`; riêng `csv_translate.py` (bảng giao diện) vẫn chỉ nhận tiếng Trung.
 
 ### Bước 3: Chạy QA tự động
 ```bash

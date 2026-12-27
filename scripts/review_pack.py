@@ -20,7 +20,9 @@ import json
 import re
 from pathlib import Path
 
-LANG = {"ko": "tiếng Hàn", "zh": "tiếng Trung"}
+LANG = {"ko": "tiếng Hàn", "zh": "tiếng Trung", "ja": "tiếng Nhật"}
+NAME_RULE = "Tên giữ romaja như bản tiếng Anh (Jihyuk, Hyeji…); không phiên Hán-Việt."
+NAME_RULE_JA = "Tên người Nhật giữ romaji theo glossary, họ đứng trước (Sato Yui…); không phiên Hán-Việt, không để hậu tố -san/-kun/-chan."
 
 
 def brief(game: str, lang: str, part: str) -> str:
@@ -33,7 +35,7 @@ Bạn là biên tập viên độc lập. Đọc HẾT các cảnh bên dưới 
 
 ## Quyết định đã chốt (KHÔNG báo là lỗi)
 - Xưng hô theo bảng XƯNG HÔ bên dưới, kể cả các mốc đổi theo cảnh. Chỉ báo lỗi khi bản dịch trái bảng, hoặc khi bản gốc cho thấy rõ người nói/người nghe khác với cột `nói → nghe`.
-- Tên giữ romaja như bản tiếng Anh (Jihyuk, Hyeji…); không phiên Hán-Việt.
+- {NAME_RULE_JA if lang == LANG["ja"] else NAME_RULE}
 - Không dùng "bạn" làm đại từ. Một câu bị cắt giữa chừng sang câu sau là bình thường.
 
 ## Chỉ báo các loại lỗi sau

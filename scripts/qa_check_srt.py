@@ -20,6 +20,7 @@ STYLE_FORBIDDEN_VI: Dict[str, List[str]] = {
     "xianxia": ["ok", "okay", "boss", "sếp", "level", "skill", "mana", "buff", "bạn", "mình"],
     "modern": ["tại hạ", "bản tọa", "nô tỳ", "vi thần", "thần thiếp"],
     "western": ["tại hạ", "bản tọa", "nô tỳ", "vi thần", "thần thiếp"],
+    "japanese-modern": ["tại hạ", "bản tọa", "nô tỳ", "ngươi", "-san", "-kun", "-chan", "-sama", "-senpai", "-sensei"],
 }
 
 # Valid Vietnamese compounds that should not trigger standalone forbidden-pronoun warnings
@@ -80,10 +81,11 @@ def run_qa(
 
     forbidden = STYLE_FORBIDDEN_VI.get(style.lower(), [])
     forb_patterns: List[Tuple[str, re.Pattern]] = [
-        (term, re.compile(rf"(?i)(?<!\w){re.escape(term)}(?!\w)")) for term in forbidden
+        (term, re.compile(rf"(?i){'' if term.startswith('-') else '(?<!\\w)'}{re.escape(term)}(?!\w)")) for term in forbidden
     ]
     style_warnings: Dict[str, List[str]] = {term: [] for term in forbidden}
 
+    kana_left: List[str] = []
     cps_outliers = 0
     cpl_outliers = 0
     cps_samples: List[str] = []
@@ -138,6 +140,9 @@ def run_qa(
                 if bug in vl or (el and bug in el):
                     bug_hits[bug] += 1
 
+            if core.KANA_RE.search(v["src"]):
+                kana_left.append(f"{bf.name}#{b['index']}: {v['src']}")
+
             # Style forbidden term check (VI)
             vi_for_style = SAFE_COMPOUNDS_VI.sub("", v["src"])
             for term, rx in forb_patterns:
@@ -176,6 +181,7 @@ def run_qa(
         "bug_hits": {k: v for k, v in bug_hits.items() if v > 0},
         "style_warning_counts": {k: len(v) for k, v in style_warnings.items() if v},
         "style_warning_samples": {k: v[:3] for k, v in style_warnings.items() if v},
+        "kana_left": kana_left,
         "cps_outliers": cps_outliers,
         "cps_samples": cps_samples,
         "cpl_outliers": cpl_outliers,
@@ -194,7 +200,7 @@ def main() -> int:
     ap.add_argument("--check-bugs", default="", help="Comma-separated extra MT bugs to ensure are gone")
     ap.add_argument("--max-cps", type=float, default=28.0, help="Soft warning threshold for Vietnamese CPS")
     ap.add_argument("--max-cpl", type=int, default=65, help="Soft warning threshold for Vietnamese line length")
-    ap.add_argument("--strict", action="store_true", help="Exit non-zero if MT bugs or style warnings exist")
+    ap.add_argument("--strict", action="store_true", help="Exit non-zero if MT bugs, style warnings or leftover kana exist")
     args = ap.parse_args()
 
     if args.mode == "bilingual" and not args.out_en.strip():
@@ -235,6 +241,11 @@ def main() -> int:
     else:
         print("Style lint: PASS (0 forbidden-term warnings)")
 
+    if res["kana_left"]:
+        print(f"Untranslated Japanese kana in VI: {len(res['kana_left'])} cue(s)")
+        for s in res["kana_left"][:5]:
+            print(f"  [KANA] {s}")
+
     print(f"Pacing check (VI): CPS>{args.max_cps:g} outliers={res['cps_outliers']}, CPL>{args.max_cpl} outliers={res['cpl_outliers']}")
     for s in res["cps_samples"][:3]:
         print(f"  [CPS] {s}")
@@ -243,7 +254,7 @@ def main() -> int:
 
     if res["hard_errors"]:
         return 1
-    if args.strict and (res["bug_hits"] or res["style_warning_counts"]):
+    if args.strict and (res["bug_hits"] or res["style_warning_counts"] or res["kana_left"]):
         return 2
     return 0
 

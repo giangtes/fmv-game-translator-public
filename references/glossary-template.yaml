@@ -2,8 +2,8 @@
 # Adapt this file for each game before running scripts/translate_fmv_srt.py.
 
 game_title: "<Game Title (e.g., Hua Manlou / 花满楼)>"
-style: "cotrang"         # Options: cotrang | modern | xianxia | western | <path/to/custom.md>
-source_lang: "auto"      # Options: auto | zh | en
+style: "cotrang"         # Options: cotrang | modern | xianxia | western | korean-modern | japanese-modern | <path/to/custom.md>
+source_lang: "auto"      # Options: auto | zh | ja | en
 setting: "<Brief genre, era, and story premise so the LLM stays in-world>"
 
 # Optional deterministic replacements applied BEFORE sending text to the LLM
@@ -13,7 +13,7 @@ pre_replace:
     to: "<Canonical clean name/term (e.g., Liu Qishuang)>"
 
 characters:
-  - cn: "<Original Name (CN or EN)>"
+  - cn: "<Original Name (CN, JA or EN)>"   # Japanese: vi/en is the romaji reading (佐藤 -> Sato), checked against the game
     gender: "<MALE | FEMALE>"
     role: "<protagonist | senior sister | maid | boss | rival ...>"
     en: "<Target English Name (short form)>"

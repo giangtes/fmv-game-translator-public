@@ -1,6 +1,6 @@
 ---
 name: fmv-game-translator
-description: Localize FMV and story games into Vietnamese. Use when translating game subtitle files (.srt/.vtt/.ass, Chinese or machine-translated English), patching a Unity IL2CPP + YooAsset game (bundles, data CSVs, prefab UI, fonts, code strings) or a game that keeps its text in SQLite databases, reviewing a game translation (address forms, choices, clipped UI), or answering plot questions from a localized game's data. Not for general document translation or non-game subtitles.
+description: Localize FMV and story games into Vietnamese. Use when translating game subtitle files (.srt/.vtt/.ass, Chinese, Japanese or machine-translated English), patching a Unity IL2CPP + YooAsset game (bundles, data CSVs, prefab UI, fonts, code strings) or a game that keeps its text in SQLite databases, reviewing a game translation (address forms, choices, clipped UI), or answering plot questions from a localized game's data. Not for general document translation or non-game subtitles.
 metadata:
   version: 3.4.0
 ---
