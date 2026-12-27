@@ -1,8 +1,8 @@
 ---
 name: fmv-game-translator
-description: Localize FMV and story games into Vietnamese. Use when translating game subtitle files (.srt/.vtt/.ass, Chinese, Japanese or machine-translated English), patching a Unity IL2CPP + YooAsset game (bundles, data CSVs, prefab UI, fonts, code strings) or a game that keeps its text in SQLite databases, reviewing a game translation (address forms, choices, clipped UI), or answering plot questions from a localized game's data. Not for general document translation or non-game subtitles.
+description: Localize FMV and story games, and translate novels (.txt/.epub), into Vietnamese. Use when translating a novel or web novel from Chinese, Japanese, Korean or English, translating game subtitle files (.srt/.vtt/.ass, Chinese, Japanese or machine-translated English), patching a Unity IL2CPP + YooAsset game (bundles, data CSVs, prefab UI, fonts, code strings) or a game that keeps its text in SQLite databases, reviewing a game translation (address forms, choices, clipped UI), or answering plot questions from a localized game's data. Not for general document translation.
 metadata:
-  version: 3.4.0
+  version: 3.5.0
 ---
 
 # FMV Game Translator
@@ -16,6 +16,7 @@ Vietnamese localization for FMV and story games, built across four shipped games
 | Game ships readable subtitle files | `scripts/translate_fmv_srt.py` pipeline: README.md, sections "Hướng dẫn chạy nhanh" and "Mù bối cảnh" |
 | Unity game with YooAsset bundles and IL2CPP (subtitles, tables and UI inside bundles) | [references/unity-yooasset-localization.md](references/unity-yooasset-localization.md): read it whole before the first command |
 | Game keeps its text in plain SQLite files it downloads to the user profile (one column per language) | [references/sqlite-mdb-localization.md](references/sqlite-mdb-localization.md): finish its probe steps before translating |
+| Novel or web novel (.txt, .epub, a folder of chapters) | `scripts/novel_translate.py`: README.md, section "Dịch tiểu thuyết". Have the user correct the glossary draft and read chapters 1-3 before running the whole book |
 | Review, fix wording, or answer story questions for a localized game | The game's own reference; for YooAsset games, section "Bài học" |
 
 ## Guardrails

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fmv-game-translator"
-version = "3.3.0"
+version = "3.5.0"
 description = "Vietnamese localization toolkit for FMV and story games: chunked LLM subtitle translation (ZH/EN -> VI) with dictionaries, Scene Cards and QA, plus Unity IL2CPP/YooAsset bundle, data-table, font and code-string patching."
 readme = "README.md"
 requires-python = ">=3.9"

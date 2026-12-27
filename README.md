@@ -1,4 +1,4 @@
-# FMV Game Translator (`fmv-game-translator` v3.3.0)
+# FMV Game Translator (`fmv-game-translator` v3.5.0)
 
 Bộ công cụ dịch phụ đề game FMV & game cốt truyện (`.srt`, `.vtt`, `.ass`/`.ssa`) từ **tiếng Trung (`zh`)**, **tiếng Nhật (`ja`)** hoặc **tiếng Anh (`en`)** sang **tiếng Việt (`vi-only`)** hoặc **song ngữ (`bilingual`: EN + VI)** bằng Python chuẩn (không cần cài thêm thư viện ngoài), điều phối LLM qua `omp -p` (hỗ trợ `ollama-cloud/deepseek-v4.1-flash:1017` hoặc bất kỳ model nào trong `omp`).
 
@@ -21,6 +21,7 @@ fmv-game-translator/
 │   ├── fetch_dicts.py            # Tải từ điển mã nguồn mở (hanviet.csv, idiom.csv) về ~/.cache/
 │   ├── qa_check_srt.py           # Pass 3: kiểm tra placeholder, tag, CJK sót, từ hiện đại lọt cổ trang, CPS/CPL
 │   ├── story_translate.py, csv_translate.py   # Dịch theo chương / theo bảng CSV (game Unity)
+│   ├── novel_translate.py        # Dịch tiểu thuyết .txt/.epub theo chương, có trí nhớ cốt truyện
 │   ├── yooasset_*.py, il2cpp_literals.py, dotnet_ldstr_patch.py  # Trích/vá bundle YooAsset, metadata IL2CPP, assembly .NET
 │   ├── yincang_*.py, yincang_*.sh             # Bản cài đặt cho 隐藏真探 (vá, gỡ, soát, câu chữ đã duyệt)
 │   └── tests/
@@ -29,7 +30,7 @@ fmv-game-translator/
 │   ├── glossary-template.yaml    # Mẫu glossary nhân vật, giới tính, ma trận xưng hô, pre_replace
 │   ├── unity-yooasset-localization.md  # Playbook việt hoá game Unity IL2CPP + YooAsset và bài học
 │   ├── sqlite-mdb-localization.md  # Playbook game giữ chữ trong database SQLite (The Serena Villa Files)
-│   ├── styles/                   # Style guides: cotrang, danguo, modern, xianxia, western, korean-modern, japanese-modern
+│   ├── styles/                   # Style guides: cotrang, danguo, modern, xianxia, western, korean-modern, japanese-modern, novel
 │   └── dicts/                    # Từ điển TSV tích hợp sẵn (ZH->VI và EN-MT->VI cho từng thể loại)
 ├── unity_mod/
 │   └── HuamanlouFix/             # Mẫu plugin BepInEx 5 (C#) sửa font UGUI/AVProVideo & thay thế chuỗi UI
@@ -160,6 +161,35 @@ Quy trình vá trực tiếp bundle, bảng dữ liệu, font, chuỗi trong cod
 ## Việt hoá game giữ chữ trong database SQLite (The Serena Villa Files)
 
 Cách dò kho chữ, chọn ô ngôn ngữ, dịch, vá và dữ liệu lối chơi nằm trong [references/sqlite-mdb-localization.md](references/sqlite-mdb-localization.md).
+
+---
+
+## Dịch tiểu thuyết (`novel_translate.py`)
+
+Nhận `.txt`, `.epub` hoặc thư mục mỗi chương một file `.txt`/`.md`; nguồn Trung, Nhật, Hàn, Anh. Kết quả ra cùng định dạng.
+
+```bash
+# 1. Đọc 10 chương đầu, lập bảng tên nháp
+python3 scripts/novel_translate.py prepare --input book.epub --work work/
+
+# 2. Soát work/glossary_draft.yaml (tên, giới tính, xưng hô, đại từ lời kể), lưu thành work/glossary.yaml, rồi dịch
+python3 scripts/novel_translate.py translate --input book.epub --work work/ \
+  --glossary work/glossary.yaml --style xianxia --polish --out book.vi.epub
+```
+
+Dừng giữa chừng thì chạy lại đúng lệnh cũ để tiếp tục. Nên dịch thử `--chapters 1-3`, đọc rồi mới chạy cả truyện. `--redo 12` dịch lại một chương; `work/qa.md` liệt kê chỗ cần xem và tên máy tự đặt.
+
+| | Phụ đề FMV | Tiểu thuyết |
+|---|---|---|
+| Đơn vị | câu thoại có mốc giờ | đoạn văn, gồm lời kể và lời thoại |
+| Độ dài câu | rút gọn để kịp đọc | dịch đủ, đoạn ngắn bất thường bị dịch lại |
+| Trí nhớ | vài câu trước, thẻ cảnh | tóm tắt các chương trước, tên và xưng hô đã dùng |
+| Thứ tự | nhiều chương song song | lần lượt từng chương, vì chương sau cần trí nhớ của chương trước |
+| Định dạng | giữ mốc giờ, thẻ | giữ nguyên trang EPUB, ảnh, mục lục |
+
+Giới hạn: không đọc PDF và EPUB có DRM; tên sách trong EPUB giữ nguyên bản gốc; mục lục chỉ đổi khi nhãn trùng với tiêu đề trong bài.
+
+Ý tưởng tham khảo (không dùng mã của họ): [DelTA](https://github.com/YutongWang1216/DocMTAgent) (bộ nhớ nhiều tầng), [Tolmach](https://github.com/KazKozDev/book-translator) (bảng tên duyệt trước, sửa nhỏ có kiểm tra), [cipher](https://github.com/Siddhj2206/cipher) (rút tên sau mỗi chương, theo dõi trạng thái), [bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker) (tóm tắt chuyển giao), [epub-translator](https://github.com/oomol-lab/epub-translator) (giữ cấu trúc EPUB).
 
 ---
 
