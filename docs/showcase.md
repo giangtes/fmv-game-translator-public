@@ -2,6 +2,33 @@
 
 Các câu dưới đây lấy từ game đã Việt hoá bằng bộ công cụ này. Đây là **bản cuối, máy dịch rồi người soát**, không phải bản nháp máy chạy một lần. Nguồn dữ liệu nằm trong [`examples/`](../examples).
 
+## Đọc liền một đoạn
+
+隐藏真探, ngay màn mở đầu (chương 00, không lộ cốt truyện). Một vị khách tìm đến chủ tiệm đồng hồ:
+
+> Ông chủ Tống.  
+> Cánh cửa này của ông khó mở hơn cả két sắt Ngân hàng Hối Phong.  
+> Bà biết tôi?  
+> Đúng vậy.  
+> Trước đây tôi với lão gia từng ghé tiệm của ông mà.  
+> Ông chủ Tống đúng là quý nhân hay quên.  
+> Xin lỗi bà.  
+> Trong tiệm khách ra vào tấp nập, tôi nhớ không hết.  
+> Bà tìm tôi có việc gì?  
+> Tháng sau là thượng thọ lục tuần của lão gia tôi.  
+> Tôi muốn mua ở chỗ ông  
+> một chiếc đồng hồ vàng Thụy Sĩ làm quà mừng thọ.  
+> Nhưng nghe người làm trong tiệm nói  
+> hàng tốt ông đều mang lên Thượng Hải cả rồi.  
+> Vé khoang nhất của tôi ở ngay cạnh phòng ông.  
+> Xét tình chúng ta có duyên gặp nhau,  
+> ông làm ơn  
+> cho tôi xem mấy chiếc đồng hồ trong vali nhé.  
+> Ưng thì giao dịch tiền mặt ngay.  
+> Ông thấy sao?  
+
+Cả game có 840 video và 14.033 câu phụ đề đã Việt hoá.
+
 ## 隐藏真探: trinh thám Dân Quốc, nguồn tiếng Trung
 
 ### Xưng hô theo quan hệ
