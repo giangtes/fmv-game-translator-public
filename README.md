@@ -24,6 +24,17 @@ Cần:
 
 Agent dùng repo như một skill qua [SKILL.md](SKILL.md).
 
+## Xem thử bản dịch
+
+| Game | Câu gốc | Bản Việt |
+|---|---|---|
+| 隐藏真探 | 你有事情瞒着我 | Cháu có chuyện giấu chú. |
+| 隐藏真探 | 你背后到底是什么人 | Kẻ đứng sau ông rốt cuộc là ai? |
+| 隐藏真探 (câu đố) | 甘字断横梁，多载鬓已斑。 | Chữ 甘 (cam) gãy mất một xà ngang; bao năm tháng trôi qua, tóc mai đã điểm sương. |
+| Hoa Mãn Lâu | Bullying Frost (tên bị dịch máy hỏng) | Liễu Khi Sương |
+
+Cùng một chữ 你, bản Việt chọn "cháu" hay "ông" tuỳ người nói. Đây là bản cuối, máy dịch rồi người soát. [Xem thêm ví dụ từ 4 game](docs/showcase.md).
+
 ## Đã dùng cho
 
 - **Hoa Mãn Lâu (花满楼)**: 610 file, 16.121 dòng thoại, cổ trang, nguồn tiếng Anh dịch máy, kèm mod BepInEx sửa font.
