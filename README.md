@@ -1,20 +1,44 @@
 # FMV Game Translator (`fmv-game-translator` v3.5.0)
 
-Bộ công cụ dịch phụ đề game FMV & game cốt truyện (`.srt`, `.vtt`, `.ass`/`.ssa`) từ **tiếng Trung (`zh`)**, **tiếng Nhật (`ja`)** hoặc **tiếng Anh (`en`)** sang **tiếng Việt (`vi-only`)** hoặc **song ngữ (`bilingual`: EN + VI)** bằng Python chuẩn (không cần cài thêm thư viện ngoài), điều phối LLM qua `omp -p` (hỗ trợ `ollama-cloud/deepseek-v4.1-flash:1017` hoặc bất kỳ model nào trong `omp`).
+Bộ công cụ dịch **phụ đề game FMV, game cốt truyện và tiểu thuyết** sang tiếng Việt bằng LLM, giữ nhất quán tên riêng và xưng hô.
 
-Được xây dựng và kiểm chứng thực tế trên ba game FMV Steam:
-- **Hoa Mãn Lâu (花满楼 / `huamanlou`)** — 610 file `.srt` (16.121 dòng thoại, cổ trang, nguồn `Str/en/` + BepInEx mod sửa font & phụ đề + UI tiếng Việt).
-- **Rebooted Fate (逆袭重启)** — 349 file `.srt` (5.531 dòng thoại, hiện đại, nguồn `Subtitles/Zh/` tiếng Trung gốc).
-- **隐藏真探** — Unity IL2CPP + YooAsset: phụ đề trong bundle, bảng dữ liệu, giao diện prefab, font và chuỗi trong code (Dân Quốc, nguồn tiếng Trung).
+| Bạn muốn dịch | Định dạng | Nguồn | Công cụ |
+|---|---|---|---|
+| Phụ đề game | `.srt`, `.vtt`, `.ass`/`.ssa` | Trung, Nhật, Anh | [`translate_fmv_srt.py`](#hướng-dẫn-chạy-nhanh-phụ-đề) |
+| Tiểu thuyết, web novel | `.txt`, `.epub`, thư mục chương | Trung, Nhật, Hàn, Anh | [`novel_translate.py`](#dịch-tiểu-thuyết) |
+| Game Unity (YooAsset) | bundle, bảng CSV, giao diện, chuỗi code | Trung | [Playbook Unity](references/unity-yooasset-localization.md) |
+| Game lưu chữ trong SQLite | `.db` | Hàn, Trung, Anh | [Playbook SQLite](references/sqlite-mdb-localization.md) |
+
+Phụ đề có thể xuất chỉ tiếng Việt (`vi-only`) hoặc song ngữ Anh–Việt (`bilingual`).
+
+## Bắt đầu
+
+```bash
+git clone https://github.com/giangtes/fmv-game-translator-public.git
+cd fmv-game-translator-public
+```
+
+Cần:
+- Python 3.9 trở lên trên Linux, macOS hoặc WSL. Dịch phụ đề và tiểu thuyết chỉ dùng thư viện chuẩn; vá game Unity cần thêm `pip install UnityPy pillow pefile dnfile`, còn `speaker_check.py` cần `pyyaml`.
+- CLI `omp` đã cấu hình model, mặc định `ollama-cloud/deepseek-v4.1-flash:1017`, đổi bằng `--model`. `novel_translate.py` và `story_translate.py` cũng nhận `--model claude-…` qua Claude CLI.
 
 Agent dùng repo như một skill qua [SKILL.md](SKILL.md).
+
+## Đã dùng cho
+
+- **Hoa Mãn Lâu (花满楼)**: 610 file, 16.121 dòng thoại, cổ trang, nguồn tiếng Anh dịch máy, kèm mod BepInEx sửa font.
+- **Rebooted Fate (逆袭重启)**: 349 file, 5.531 dòng thoại, hiện đại, nguồn tiếng Trung.
+- **隐藏真探**: game Unity thời Dân Quốc, vá cả phụ đề, giao diện, font và chuỗi trong code.
+- **The Serena Villa Files**: phim tình cảm Hàn Quốc, chữ nằm trong SQLite.
+
+Dịch tiếng Nhật và tiểu thuyết là phần mới, đến nay chỉ thử trên mẫu ngắn. Hãy dịch thử vài cảnh hoặc vài chương trước khi chạy hết.
 
 ---
 
 ## Cấu trúc dự án
 
 ```text
-fmv-game-translator/
+fmv-game-translator-public/
 ├── scripts/
 │   ├── translate_fmv_srt.py      # Engine dịch chính (chunking, sliding window, Trie dict, pre-normalize, Scene Card)
 │   ├── extract_candidates.py     # Pass 1: quét toàn bộ phụ đề trích tên riêng/xưng hô + gợi ý Hán-Việt
@@ -24,14 +48,15 @@ fmv-game-translator/
 │   ├── novel_translate.py        # Dịch tiểu thuyết .txt/.epub theo chương, có trí nhớ cốt truyện
 │   ├── yooasset_*.py, il2cpp_literals.py, dotnet_ldstr_patch.py  # Trích/vá bundle YooAsset, metadata IL2CPP, assembly .NET
 │   ├── yincang_*.py, yincang_*.sh             # Bản cài đặt cho 隐藏真探 (vá, gỡ, soát, câu chữ đã duyệt)
+│   ├── serena_*.py               # Trích/vá database SQLite của The Serena Villa Files
+│   ├── vi_address_lint.py, speaker_check.py, review_pack.py  # Soát xưng hô, đóng gói cho người soát
 │   └── tests/
-│       └── test_translate_fmv_srt.py
 ├── references/
 │   ├── glossary-template.yaml    # Mẫu glossary nhân vật, giới tính, ma trận xưng hô, pre_replace
 │   ├── unity-yooasset-localization.md  # Playbook việt hoá game Unity IL2CPP + YooAsset và bài học
 │   ├── sqlite-mdb-localization.md  # Playbook game giữ chữ trong database SQLite (The Serena Villa Files)
 │   ├── styles/                   # Style guides: cotrang, danguo, modern, xianxia, western, korean-modern, japanese-modern, novel
-│   └── dicts/                    # Từ điển TSV tích hợp sẵn (ZH->VI và EN-MT->VI cho từng thể loại)
+│   └── dicts/                    # Từ điển TSV tích hợp sẵn (ZH, JA và EN dịch máy sang VI, theo thể loại)
 ├── unity_mod/
 │   └── HuamanlouFix/             # Mẫu plugin BepInEx 5 (C#) sửa font UGUI/AVProVideo & thay thế chuỗi UI
 ├── examples/
@@ -45,10 +70,10 @@ fmv-game-translator/
 
 ---
 
-## Tính năng chính
+## Tính năng chính (phụ đề)
 
 1. **Đa định dạng, không làm hỏng timing/tag**: Hỗ trợ `.srt` (giữ nguyên `<b>...</b>` và CRLF `\r\n`), `.vtt` (giữ `WEBVTT`, `NOTE`, cue settings), `.ass`/`.ssa` (giữ nguyên header, style và tag đầu dòng `{\an8}`).
-2. **Đa thể loại & Từ điển động theo từng chunk (Prefix-Trie)**: Tự động nạp bộ từ điển đúng theo cặp `(style, source_lang)` (`cotrang`, `modern`, `xianxia`, `western`), hỗ trợ thêm từ điển ngoài (`idiom.csv` 30.885 thành ngữ, `VietPhrase.txt` UTF-16, `.tsv` riêng).
+2. **Đa thể loại & Từ điển động theo từng chunk (Prefix-Trie)**: Tự động nạp bộ từ điển đúng theo cặp `(style, source_lang)` (`cotrang`, `modern`, `xianxia`, `western`, `japanese-modern`), hỗ trợ thêm từ điển ngoài (`idiom.csv` 30.885 thành ngữ, `VietPhrase.txt` UTF-16, `.tsv` riêng).
 3. **Chuẩn hóa cứng trước khi gọi LLM (`pre_replace` / `mt_bugs`) — mặc định BẬT**:
    - Đọc mục `pre_replace:` và `characters[].mt_bugs:` trong `glossary.yaml`.
    - Thay thế chính xác (có kiểm tra biên từ cho ASCII, ưu tiên cụm dài trước) các lỗi dịch máy của bản gốc tiếng Anh (ví dụ `Bullying Frost` → `Liu Qishuang`) **trước khi gửi vào LLM**, giúp triệt tiêu hoàn toàn lỗi dịch nửa vời như `"Bắt nạt Khi Sương"`.
@@ -63,15 +88,11 @@ fmv-game-translator/
 
 ---
 
-## Hướng dẫn chạy nhanh
-
-### Yêu cầu
-- Python `>= 3.9` (chỉ dùng standard library).
-- CLI `omp` đã cấu hình provider/model (mặc định `ollama-cloud/deepseek-v4.1-flash:1017`).
+## Hướng dẫn chạy nhanh: phụ đề
 
 ### Bước 0: Tải từ điển Hán-Việt & Thành ngữ (chỉ làm 1 lần)
 ```bash
-python3 scripts/fetch_dicts.py --preset core
+python3 scripts/fetch_dicts.py --set core
 ```
 
 ### Bước 1: Quét phụ đề gốc để lập `glossary.yaml`
@@ -79,7 +100,7 @@ python3 scripts/fetch_dicts.py --preset core
 python3 scripts/extract_candidates.py \
   --input-dir /path/to/game/Subtitles/Zh \
   --hanviet ~/.cache/fmv-game-translator/dicts/hanviet.csv \
-  --out candidates.md
+  --out-json candidates.json
 ```
 Sau đó copy `references/glossary-template.yaml` (hoặc xem `examples/`) để điền tên nhân vật, giới tính, ma trận xưng hô và `pre_replace` (nếu dịch từ tiếng Anh dịch máy).
 
@@ -131,8 +152,8 @@ File Shift_JIS được đọc trực tiếp. Tên người Nhật dùng romaji 
 ### Bước 3: Chạy QA tự động
 ```bash
 python3 scripts/qa_check_srt.py \
-  --orig-dir /path/to/Subtitles/Zh \
-  --vi-dir ./out_vi \
+  --backup-dir /path/to/Subtitles/Zh \
+  --out-vi ./out_vi \
   --mode vi-only \
   --style modern \
   --max-cps 28
@@ -154,17 +175,7 @@ Ba tầng giải pháp theo thứ tự từ nhanh đến triệt để nhất:
 
 ---
 
-## Việt hoá game Unity IL2CPP + YooAsset (隐藏真探)
-
-Quy trình vá trực tiếp bundle, bảng dữ liệu, font, chuỗi trong code (không mod runtime), cách cập nhật sau khi game đổi phiên bản và các bài học soát dịch nằm trong [references/unity-yooasset-localization.md](references/unity-yooasset-localization.md).
-
-## Việt hoá game giữ chữ trong database SQLite (The Serena Villa Files)
-
-Cách dò kho chữ, chọn ô ngôn ngữ, dịch, vá và dữ liệu lối chơi nằm trong [references/sqlite-mdb-localization.md](references/sqlite-mdb-localization.md).
-
----
-
-## Dịch tiểu thuyết (`novel_translate.py`)
+## Dịch tiểu thuyết
 
 Nhận `.txt`, `.epub` hoặc thư mục mỗi chương một file `.txt`/`.md`; nguồn Trung, Nhật, Hàn, Anh. Kết quả ra cùng định dạng.
 
@@ -193,8 +204,26 @@ Giới hạn: không đọc PDF và EPUB có DRM; tên sách trong EPUB giữ ng
 
 ---
 
+## Việt hoá game Unity IL2CPP + YooAsset (隐藏真探)
+
+Quy trình vá trực tiếp bundle, bảng dữ liệu, font, chuỗi trong code (không mod runtime), cách cập nhật sau khi game đổi phiên bản và các bài học soát dịch nằm trong [references/unity-yooasset-localization.md](references/unity-yooasset-localization.md).
+
+## Việt hoá game giữ chữ trong database SQLite (The Serena Villa Files)
+
+Cách dò kho chữ, chọn ô ngôn ngữ, dịch, vá và dữ liệu lối chơi nằm trong [references/sqlite-mdb-localization.md](references/sqlite-mdb-localization.md).
+
+---
+
 ## Chạy bộ Unit Test
 
 ```bash
 python3 -m unittest discover -s scripts/tests -v
 ```
+
+Test không gọi model và không cần mạng.
+
+---
+
+## Giấy phép
+
+Mã nguồn theo [giấy phép MIT](LICENSE). Tên game và các chuỗi trích từ game trong `examples/` thuộc về nhà phát hành tương ứng. Repo không chứa dữ liệu game; hãy dùng với bản game hoặc sách mà bạn có quyền sử dụng.
